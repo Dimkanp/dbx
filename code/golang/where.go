@@ -7,8 +7,8 @@ package golang
 import (
 	"fmt"
 
-	"storj.io/dbx/consts"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 type ConditionArg struct {

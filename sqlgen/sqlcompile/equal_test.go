@@ -7,9 +7,9 @@ package sqlcompile
 import (
 	"testing"
 
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqltest"
-	"storj.io/dbx/testutil"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqltest"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestEqual(t *testing.T) {

@@ -7,8 +7,8 @@ package xform
 import (
 	"text/scanner"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformWheres(lookup *lookup, models map[string]scanner.Position, ast_wheres []*ast.Where) (wheres []*ir.Where, err error) {

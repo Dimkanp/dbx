@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "storj.io/dbx/testsuite/generated/default_fields"
-	"storj.io/dbx/testutil"
+	. "github.com/Dimkanp/dbx/testsuite/generated/default_fields"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestDefaultFields(t *testing.T) {

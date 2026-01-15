@@ -5,8 +5,8 @@
 package syntax
 
 import (
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 func parseFieldRefs(node *tupleNode, needs_dot bool) (*ast.FieldRefs, error) {

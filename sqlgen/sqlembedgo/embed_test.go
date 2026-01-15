@@ -8,10 +8,10 @@ import (
 	"go/parser"
 	"testing"
 
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqlcompile"
-	"storj.io/dbx/sqlgen/sqltest"
-	"storj.io/dbx/testutil"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
+	"github.com/Dimkanp/dbx/sqlgen/sqltest"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestGolang(t *testing.T) {

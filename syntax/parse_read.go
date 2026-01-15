@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseRead(node *tupleNode) (*ast.Read, error) {
 	read := new(ast.Read)

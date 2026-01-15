@@ -5,8 +5,8 @@
 package xform
 
 import (
-	"storj.io/dbx/ast"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func Transform(ast_root *ast.Root) (root *ir.Root, err error) {

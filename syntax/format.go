@@ -8,7 +8,7 @@ import (
 	"bytes"
 	"strings"
 
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 func Format(path string, data []byte) (formatted []byte, err error) {

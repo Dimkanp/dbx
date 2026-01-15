@@ -7,7 +7,7 @@ package ir
 import (
 	"fmt"
 
-	"storj.io/dbx/consts"
+	"github.com/Dimkanp/dbx/consts"
 )
 
 type AutoInsert struct {

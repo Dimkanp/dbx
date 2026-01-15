@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseSuffix(node *tupleNode) (*ast.Suffix, error) {
 	suf := new(ast.Suffix)

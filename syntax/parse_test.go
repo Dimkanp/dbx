@@ -7,7 +7,7 @@ package syntax
 import (
 	"testing"
 
-	"storj.io/dbx/testutil"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestEmptyParse(t *testing.T) {

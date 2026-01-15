@@ -9,7 +9,7 @@ import (
 	"strings"
 	"text/scanner"
 
-	"storj.io/dbx/consts"
+	"github.com/Dimkanp/dbx/consts"
 )
 
 type Root struct {

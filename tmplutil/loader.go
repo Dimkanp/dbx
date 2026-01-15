@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"text/template"
 
-	"storj.io/dbx/internal/inflect"
+	"github.com/Dimkanp/dbx/internal/inflect"
 )
 
 type Loader interface {

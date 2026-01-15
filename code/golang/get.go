@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"strings"
 
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sql"
-	"storj.io/dbx/sqlgen/sqlembedgo"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sql"
+	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 type Get struct {

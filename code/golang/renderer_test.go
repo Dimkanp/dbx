@@ -11,7 +11,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"storj.io/dbx/tmplutil"
+	"github.com/Dimkanp/dbx/tmplutil"
 )
 
 func TestLoadTemplate(t *testing.T) {

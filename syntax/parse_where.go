@@ -5,7 +5,7 @@
 package syntax
 
 import (
-	"storj.io/dbx/ast"
+	"github.com/Dimkanp/dbx/ast"
 )
 
 func parseWhere(node *tupleNode) (where *ast.Where, err error) {

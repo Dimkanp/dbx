@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"strings"
 
-	"storj.io/dbx/consts"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func DefaultIndexName(i *ir.Index) string {

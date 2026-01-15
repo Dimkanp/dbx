@@ -7,7 +7,7 @@ package sqlgen
 import (
 	"testing"
 
-	"storj.io/dbx/testutil"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 type rebindTestCase struct {

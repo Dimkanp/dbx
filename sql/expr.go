@@ -7,9 +7,9 @@ package sql
 import (
 	"fmt"
 
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sqlgen"
-	. "storj.io/dbx/sqlgen/sqlhelpers"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sqlgen"
+	. "github.com/Dimkanp/dbx/sqlgen/sqlhelpers"
 )
 
 func ExprSQL(expr *ir.Expr, dialect Dialect) sqlgen.SQL {

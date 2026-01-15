@@ -7,8 +7,8 @@ package syntax
 import (
 	"strconv"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 func parseField(node *tupleNode) (*ast.Field, error) {

@@ -73,9 +73,9 @@ func loadCopyright() string {
 
 func loadBundle() string {
 	source, err := exec.Command("go", "run", "golang.org/x/tools/cmd/bundle@latest",
-		"-dst", "storj.io/dbx/sqlgen/sqlbundle",
+		"-dst", "github.com/Dimkanp/dbx/sqlgen/sqlbundle",
 		"-prefix", prefix,
-		"storj.io/dbx/sqlgen").Output()
+		"github.com/Dimkanp/dbx/sqlgen").Output()
 	if err != nil {
 		_, _ = fmt.Fprintln(os.Stdout, `ensure "golang.org/x/tools/cmd/bundle" is installed`)
 		panic(err)

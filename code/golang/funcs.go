@@ -11,10 +11,10 @@ import (
 	"strings"
 	"text/template"
 
-	"storj.io/dbx/consts"
-	"storj.io/dbx/internal/inflect"
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sqlgen/sqlembedgo"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/internal/inflect"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 func funcMap(dialect string) template.FuncMap {

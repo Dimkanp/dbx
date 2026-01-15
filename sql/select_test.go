@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"testing"
 
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sqlgen/sqlcompile"
-	"storj.io/dbx/sqlgen/sqlembedgo"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
+	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 func TestPagedWhereFromPK(t *testing.T) {

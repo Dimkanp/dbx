@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"text/scanner"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformExpr(lookup *lookup, models map[string]scanner.Position, ast_expr *ast.Expr, is_left bool) (expr *ir.Expr, err error) {

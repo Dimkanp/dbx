@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseIndex(node *tupleNode) (*ast.Index, error) {
 	index := new(ast.Index)

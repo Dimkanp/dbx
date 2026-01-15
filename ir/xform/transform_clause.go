@@ -7,8 +7,8 @@ package xform
 import (
 	"text/scanner"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformClauses(lookup *lookup, models map[string]scanner.Position, ast_clauses []*ast.Clause) (clauses []*ir.Clause, err error) {

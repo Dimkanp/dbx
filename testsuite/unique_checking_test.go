@@ -10,8 +10,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "storj.io/dbx/testsuite/generated/unique_checking"
-	"storj.io/dbx/testutil"
+	. "github.com/Dimkanp/dbx/testsuite/generated/unique_checking"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestUniqueChecking(t *testing.T) {

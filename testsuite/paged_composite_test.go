@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "storj.io/dbx/testsuite/generated/paged_composite"
-	"storj.io/dbx/testutil"
+	. "github.com/Dimkanp/dbx/testsuite/generated/paged_composite"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestPagedComposite(t *testing.T) {

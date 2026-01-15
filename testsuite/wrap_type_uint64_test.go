@@ -10,8 +10,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "storj.io/dbx/testsuite/generated/wrap_type_uint64"
-	"storj.io/dbx/testutil"
+	. "github.com/Dimkanp/dbx/testsuite/generated/wrap_type_uint64"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestWrapTypeUint64(t *testing.T) {

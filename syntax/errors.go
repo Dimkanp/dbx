@@ -7,7 +7,7 @@ package syntax
 import (
 	"text/scanner"
 
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 func expectedKeyword(pos scanner.Position, actual string, expected ...string) (err error) {

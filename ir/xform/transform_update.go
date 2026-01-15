@@ -5,9 +5,9 @@
 package xform
 
 import (
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformUpdate(lookup *lookup, ast_upd *ast.Update) (upd *ir.Update, err error) {

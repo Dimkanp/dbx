@@ -5,8 +5,8 @@
 package code
 
 import (
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sql"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sql"
 )
 
 type Renderer interface {

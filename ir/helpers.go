@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"sort"
 
-	"storj.io/dbx/consts"
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 // returns true if left is a subset of right

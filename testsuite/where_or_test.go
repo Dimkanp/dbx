@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "storj.io/dbx/testsuite/generated/where_or"
-	"storj.io/dbx/testutil"
+	. "github.com/Dimkanp/dbx/testsuite/generated/where_or"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func TestWhereOr(t *testing.T) {

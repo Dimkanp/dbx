@@ -5,9 +5,9 @@
 package xform
 
 import (
-	"storj.io/dbx/consts"
-	"storj.io/dbx/errutil"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/errutil"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformField(lookup *lookup, field_entry *fieldEntry) (err error) {

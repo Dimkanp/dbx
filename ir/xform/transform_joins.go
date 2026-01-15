@@ -18,9 +18,9 @@ package xform
 import (
 	"text/scanner"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func transformJoins(lookup *lookup, in_scope []*ir.Model, ast_joins []*ast.Join) (models map[string]scanner.Position, joins []*ir.Join, err error) {

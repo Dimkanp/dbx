@@ -15,7 +15,6 @@ require (
 	golang.org/x/tools v0.36.0
 	google.golang.org/api v0.233.0
 	google.golang.org/grpc v1.72.0
-	storj.io/dbx v0.0.0-20250902104946-f9be57d2f7dd
 )
 
 require (
@@ -73,5 +72,3 @@ require (
 	google.golang.org/protobuf v1.36.6 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
-
-replace storj.io/dbx => github.com/Dimkanp/dbx v0.0.0-20260115170532-3925e6897f6d

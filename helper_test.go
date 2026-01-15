@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"strings"
 
-	"storj.io/dbx/testutil"
+	"github.com/Dimkanp/dbx/testutil"
 )
 
 func linedSource(source []byte) string {

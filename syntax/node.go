@@ -10,7 +10,7 @@ import (
 	"strings"
 	"text/scanner"
 
-	"storj.io/dbx/errutil"
+	"github.com/Dimkanp/dbx/errutil"
 )
 
 type node interface {

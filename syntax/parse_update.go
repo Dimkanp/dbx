@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseUpdate(node *tupleNode) (*ast.Update, error) {
 	upd := new(ast.Update)

@@ -7,8 +7,8 @@ package golang
 import (
 	"fmt"
 
-	"storj.io/dbx/internal/inflect"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/internal/inflect"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func VarFromSelectable(selectable ir.Selectable, full_name bool) (v *Var) {

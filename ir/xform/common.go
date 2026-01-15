@@ -7,9 +7,9 @@ package xform
 import (
 	"text/scanner"
 
-	"storj.io/dbx/ast"
-	"storj.io/dbx/errutil"
-	"storj.io/dbx/ir"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/errutil"
+	"github.com/Dimkanp/dbx/ir"
 )
 
 func resolveFieldRefs(lookup *lookup, ast_refs []*ast.FieldRef) (fields []*ir.Field, err error) {

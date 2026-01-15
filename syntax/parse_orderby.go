@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseOrderBy(node *tupleNode) (*ast.OrderBy, error) {
 	order_by := new(ast.OrderBy)

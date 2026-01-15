@@ -8,8 +8,8 @@ import (
 	"bytes"
 	"fmt"
 
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqlbundle"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqlbundle"
 )
 
 type Condition struct {

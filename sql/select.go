@@ -7,11 +7,11 @@ package sql
 import (
 	"fmt"
 
-	"storj.io/dbx/consts"
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqlcompile"
-	. "storj.io/dbx/sqlgen/sqlhelpers"
+	"github.com/Dimkanp/dbx/consts"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
+	. "github.com/Dimkanp/dbx/sqlgen/sqlhelpers"
 )
 
 var (

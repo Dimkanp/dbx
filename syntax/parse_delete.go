@@ -4,7 +4,7 @@
 
 package syntax
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func parseDelete(node *tupleNode) (*ast.Delete, error) {
 	del := new(ast.Delete)

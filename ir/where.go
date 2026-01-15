@@ -4,7 +4,7 @@
 
 package ir
 
-import "storj.io/dbx/consts"
+import "github.com/Dimkanp/dbx/consts"
 
 type Where struct {
 	Clause *Clause

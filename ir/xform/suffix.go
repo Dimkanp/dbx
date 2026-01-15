@@ -4,7 +4,7 @@
 
 package xform
 
-import "storj.io/dbx/ast"
+import "github.com/Dimkanp/dbx/ast"
 
 func transformSuffix(suffix *ast.Suffix) []string {
 	var parts []string

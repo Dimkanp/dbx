@@ -15,12 +15,12 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"storj.io/dbx/code"
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sql"
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqlbundle"
-	"storj.io/dbx/tmplutil"
+	"github.com/Dimkanp/dbx/code"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sql"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqlbundle"
+	"github.com/Dimkanp/dbx/tmplutil"
 )
 
 type publicMethod struct {

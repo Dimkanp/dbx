@@ -5,10 +5,10 @@
 package sql
 
 import (
-	"storj.io/dbx/ir"
-	"storj.io/dbx/sqlgen"
-	"storj.io/dbx/sqlgen/sqlcompile"
-	. "storj.io/dbx/sqlgen/sqlhelpers"
+	"github.com/Dimkanp/dbx/ir"
+	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
+	. "github.com/Dimkanp/dbx/sqlgen/sqlhelpers"
 )
 
 func DeleteSQL(ir_del *ir.Delete, dialect Dialect) sqlgen.SQL {

@@ -5,8 +5,8 @@
 package syntax
 
 import (
-	"storj.io/dbx/ast"
-	"storj.io/dbx/consts"
+	"github.com/Dimkanp/dbx/ast"
+	"github.com/Dimkanp/dbx/consts"
 )
 
 func parseClause(node *tupleNode) (clause *ast.Clause, err error) {

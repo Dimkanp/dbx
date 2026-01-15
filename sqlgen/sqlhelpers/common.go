@@ -7,7 +7,7 @@ package sqlhelpers
 import (
 	"fmt"
 
-	"storj.io/dbx/sqlgen"
+	"github.com/Dimkanp/dbx/sqlgen"
 )
 
 // ls is the basic primitive for constructing larger SQLs. The first argument
