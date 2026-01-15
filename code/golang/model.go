@@ -92,6 +92,7 @@ type ModelField struct {
 	Name       string
 	ModelName  string
 	Type       string
+	Tag        string
 	Underlying UnderlyingType
 	CtorValue  string
 	MutateFn   string
@@ -115,6 +116,7 @@ func ModelFieldFromIR(field *ir.Field) *ModelField {
 		Name:      fieldName(field),
 		ModelName: structName(field.Model),
 		Type:      valueType(field.Type, field.Nullable),
+		Tag:       fieldTag(field),
 		Underlying: UnderlyingType{
 			Type:     field.Type,
 			Nullable: field.Nullable,

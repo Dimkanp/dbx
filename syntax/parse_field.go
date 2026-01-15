@@ -90,6 +90,19 @@ func parseField(node *tupleNode) (*ast.Field, error) {
 
 				return nil
 			},
+			"json_tag": func(node *tupleNode) error {
+				if field.Tag != nil {
+					return previouslyDefined(node.getPos(), "field", "json_tag", field.Tag.Pos)
+				}
+
+				value, err := node.consumeToken()
+				if err != nil {
+					return err
+				}
+				field.Tag = stringFromValue(value, value.text)
+
+				return nil
+			},
 		})
 		if err != nil {
 			return nil, err

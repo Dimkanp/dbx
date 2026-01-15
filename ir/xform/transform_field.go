@@ -15,6 +15,7 @@ func transformField(lookup *lookup, field_entry *fieldEntry) (err error) {
 	ast_field := field_entry.ast
 
 	field.Name = ast_field.Name.Value
+	field.Tag = ast_field.Tag.Get()
 	field.Column = ast_field.Column.Get()
 	field.Nullable = ast_field.Nullable.Get()
 	field.Updatable = ast_field.Updatable.Get()

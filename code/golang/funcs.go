@@ -227,6 +227,15 @@ func fieldName(f *ir.Field) string {
 	return inflect.Camelize(f.Name)
 }
 
+func fieldTag(f *ir.Field) string {
+	tag := f.Tag
+	if tag == "" {
+		tag = f.Name
+	}
+
+	return fmt.Sprintf("`json:\"%s\"`", tag)
+}
+
 func convertSuffix(suffix []string) string {
 	parts := make([]string, 0, len(suffix))
 	for _, part := range suffix {
