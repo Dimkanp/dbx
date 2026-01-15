@@ -437,7 +437,7 @@ nextval:
 
 type {{ $struct }} struct {
 {{- range .Fields }}
-	{{ .Name }} {{ .Type }}
+	{{ .Name }} {{ .Type }} {{ .Tag }}
 {{- end }}
 {{- if $options.SupportUserdata }}
 

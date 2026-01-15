@@ -25,6 +25,7 @@ type Field struct {
 	Column     string
 	Model      *Model
 	Type       consts.FieldType
+	Tag        string
 	Relation   *Relation
 	Nullable   bool
 	AutoInsert bool
