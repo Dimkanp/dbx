@@ -230,7 +230,7 @@ func fieldName(f *ir.Field) string {
 func fieldTag(f *ir.Field) string {
 	tag := f.Tag
 	if tag == "" {
-		tag = f.Name
+		tag = f.Column
 	}
 
 	return fmt.Sprintf("`json:\"%s\"`", tag)
