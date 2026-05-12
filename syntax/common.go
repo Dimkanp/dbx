@@ -9,8 +9,8 @@ import (
 
 	"github.com/spacemonkeygo/errors"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/consts"
 )
 
 var Error = errors.NewClass("syntax")

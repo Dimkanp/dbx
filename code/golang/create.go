@@ -7,9 +7,9 @@ package golang
 import (
 	"fmt"
 
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sql"
-	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sql"
+	"github.com/dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 type RawCreate struct {

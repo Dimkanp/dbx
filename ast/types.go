@@ -9,7 +9,7 @@ import (
 	"strings"
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/consts"
 )
 
 type Root struct {

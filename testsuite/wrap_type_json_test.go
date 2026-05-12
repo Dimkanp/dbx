@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "github.com/Dimkanp/dbx/testsuite/generated/wrap_type_json"
-	"github.com/Dimkanp/dbx/testutil"
+	. "github.com/dimkanp/dbx/testsuite/generated/wrap_type_json"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 func TestWrapTypeJson(t *testing.T) {

@@ -8,7 +8,7 @@ import (
 	"bytes"
 	"strings"
 
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 func Format(path string, data []byte) (formatted []byte, err error) {

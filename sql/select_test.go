@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
-	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sqlgen/sqlcompile"
+	"github.com/dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 func TestPagedWhereFromPK(t *testing.T) {

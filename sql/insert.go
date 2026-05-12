@@ -5,11 +5,11 @@
 package sql
 
 import (
-	"github.com/Dimkanp/dbx/consts"
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sqlgen"
-	"github.com/Dimkanp/dbx/sqlgen/sqlcompile"
-	. "github.com/Dimkanp/dbx/sqlgen/sqlhelpers"
+	"github.com/dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sqlgen"
+	"github.com/dimkanp/dbx/sqlgen/sqlcompile"
+	. "github.com/dimkanp/dbx/sqlgen/sqlhelpers"
 )
 
 func InsertSQL(ir_cre *ir.Create, dialect Dialect) sqlgen.SQL {

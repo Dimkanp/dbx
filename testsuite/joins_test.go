@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "github.com/Dimkanp/dbx/testsuite/generated/joins"
-	"github.com/Dimkanp/dbx/testutil"
+	. "github.com/dimkanp/dbx/testsuite/generated/joins"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 func TestJoins(t *testing.T) {

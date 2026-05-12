@@ -7,8 +7,8 @@ package syntax
 import (
 	"strconv"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 func parseField(node *tupleNode) (*ast.Field, error) {

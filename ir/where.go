@@ -4,7 +4,7 @@
 
 package ir
 
-import "github.com/Dimkanp/dbx/consts"
+import "github.com/dimkanp/dbx/consts"
 
 type Where struct {
 	Clause *Clause

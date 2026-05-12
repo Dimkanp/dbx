@@ -5,9 +5,9 @@
 package xform
 
 import (
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformDelete(lookup *lookup, ast_del *ast.Delete) (del *ir.Delete, err error) {

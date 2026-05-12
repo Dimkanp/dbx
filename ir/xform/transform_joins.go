@@ -18,9 +18,9 @@ package xform
 import (
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformJoins(lookup *lookup, in_scope []*ir.Model, ast_joins []*ast.Join) (models map[string]scanner.Position, joins []*ir.Join, err error) {

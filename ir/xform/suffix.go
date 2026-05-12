@@ -4,7 +4,7 @@
 
 package xform
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func transformSuffix(suffix *ast.Suffix) []string {
 	var parts []string

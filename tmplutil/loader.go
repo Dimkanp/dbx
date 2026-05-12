@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"text/template"
 
-	"github.com/Dimkanp/dbx/internal/inflect"
+	"github.com/dimkanp/dbx/internal/inflect"
 )
 
 type Loader interface {

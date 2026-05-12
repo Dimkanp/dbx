@@ -10,7 +10,7 @@ import (
 	"strings"
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 type node interface {

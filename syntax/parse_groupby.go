@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseGroupBy(node *tupleNode) (*ast.GroupBy, error) {
 	group_by := new(ast.GroupBy)

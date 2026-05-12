@@ -7,7 +7,7 @@ package ir
 import (
 	"fmt"
 
-	"github.com/Dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/consts"
 )
 
 type AutoInsert struct {

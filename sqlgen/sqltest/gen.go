@@ -9,8 +9,8 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/Dimkanp/dbx/sqlgen"
-	"github.com/Dimkanp/dbx/testutil"
+	"github.com/dimkanp/dbx/sqlgen"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 type Generator struct {

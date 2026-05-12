@@ -7,8 +7,8 @@ package sqlcompile
 import (
 	"testing"
 
-	"github.com/Dimkanp/dbx/sqlgen/sqltest"
-	"github.com/Dimkanp/dbx/testutil"
+	"github.com/dimkanp/dbx/sqlgen/sqltest"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 func TestCompile(t *testing.T) {

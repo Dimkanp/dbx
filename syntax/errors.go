@@ -7,7 +7,7 @@ package syntax
 import (
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 func expectedKeyword(pos scanner.Position, actual string, expected ...string) (err error) {

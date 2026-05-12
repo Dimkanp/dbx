@@ -7,7 +7,7 @@ package sqlgen
 import (
 	"testing"
 
-	"github.com/Dimkanp/dbx/testutil"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 func TestTypes(t *testing.T) {

@@ -15,12 +15,12 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/Dimkanp/dbx/code"
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sql"
-	"github.com/Dimkanp/dbx/sqlgen"
-	"github.com/Dimkanp/dbx/sqlgen/sqlbundle"
-	"github.com/Dimkanp/dbx/tmplutil"
+	"github.com/dimkanp/dbx/code"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sql"
+	"github.com/dimkanp/dbx/sqlgen"
+	"github.com/dimkanp/dbx/sqlgen/sqlbundle"
+	"github.com/dimkanp/dbx/tmplutil"
 )
 
 type publicMethod struct {

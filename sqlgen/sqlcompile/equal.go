@@ -4,7 +4,7 @@
 
 package sqlcompile
 
-import "github.com/Dimkanp/dbx/sqlgen"
+import "github.com/dimkanp/dbx/sqlgen"
 
 func sqlEqual(a, b sqlgen.SQL) bool {
 	switch a := a.(type) {

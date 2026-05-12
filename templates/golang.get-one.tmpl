@@ -7,7 +7,7 @@ Get_{{ .Suffix }}({{ ctxparam .Args }}) (
 Get_{{ .Suffix }}({{ ctxarg .Args }})
 {{- end -}}
 
-{{- define "body" }}{{/* gotype: github.com/Dimkanp/dbx/code/golang.Get */}}
+{{- define "body" }}{{/* gotype: github.com/dimkanp/dbx/code/golang.Get */}}
 	{{ embedplaceholders .Info }}
 	{{ embedsql .Info "__embed_stmt" }}
 

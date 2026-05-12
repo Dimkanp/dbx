@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformExpr(lookup *lookup, models map[string]scanner.Position, ast_expr *ast.Expr, is_left bool) (expr *ir.Expr, err error) {

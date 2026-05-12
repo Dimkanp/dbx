@@ -1,4 +1,4 @@
-module github.com/Dimkanp/dbx
+module github.com/dimkanp/dbx
 
 go 1.24
 

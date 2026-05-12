@@ -7,7 +7,7 @@ package sqlhelpers
 import (
 	"fmt"
 
-	"github.com/Dimkanp/dbx/sqlgen"
+	"github.com/dimkanp/dbx/sqlgen"
 )
 
 // ls is the basic primitive for constructing larger SQLs. The first argument

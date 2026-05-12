@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseIndex(node *tupleNode) (*ast.Index, error) {
 	index := new(ast.Index)

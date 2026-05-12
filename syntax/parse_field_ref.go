@@ -5,8 +5,8 @@
 package syntax
 
 import (
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 func parseFieldRefs(node *tupleNode, needs_dot bool) (*ast.FieldRefs, error) {

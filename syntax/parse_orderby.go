@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseOrderBy(node *tupleNode) (*ast.OrderBy, error) {
 	order_by := new(ast.OrderBy)

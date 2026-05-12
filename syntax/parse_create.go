@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseCreate(node *tupleNode) (*ast.Create, error) {
 	cre := new(ast.Create)

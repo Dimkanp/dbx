@@ -7,8 +7,8 @@ package golang
 import (
 	"fmt"
 
-	"github.com/Dimkanp/dbx/consts"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/ir"
 )
 
 // Struct is used for generating go structures

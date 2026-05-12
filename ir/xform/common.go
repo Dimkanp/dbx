@@ -7,9 +7,9 @@ package xform
 import (
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func resolveFieldRefs(lookup *lookup, ast_refs []*ast.FieldRef) (fields []*ir.Field, err error) {

@@ -12,7 +12,7 @@ and can generate code to interact with sql databases.
 ## Installing
 
 ```
-go install github.com/Dimkanp/dbx@latest
+go install github.com/dimkanp/dbx@latest
 ```
 
 ## Basic Example

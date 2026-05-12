@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/Dimkanp/dbx/consts"
-	"github.com/Dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/errutil"
 )
 
 // returns true if left is a subset of right

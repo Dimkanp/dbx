@@ -7,8 +7,8 @@ package xform
 import (
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformWheres(lookup *lookup, models map[string]scanner.Position, ast_wheres []*ast.Where) (wheres []*ir.Where, err error) {

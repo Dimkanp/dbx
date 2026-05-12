@@ -5,8 +5,8 @@
 package xform
 
 import (
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func Transform(ast_root *ast.Root) (root *ir.Root, err error) {

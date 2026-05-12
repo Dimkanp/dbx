@@ -9,7 +9,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/Dimkanp/dbx/templates"
+	"github.com/dimkanp/dbx/templates"
 )
 
 func TestErrorCodes(t *testing.T) {

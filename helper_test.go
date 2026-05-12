@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/Dimkanp/dbx/testutil"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 func linedSource(source []byte) string {

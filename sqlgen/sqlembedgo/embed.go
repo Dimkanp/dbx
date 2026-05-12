@@ -8,8 +8,8 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/Dimkanp/dbx/sqlgen"
-	"github.com/Dimkanp/dbx/sqlgen/sqlbundle"
+	"github.com/dimkanp/dbx/sqlgen"
+	"github.com/dimkanp/dbx/sqlgen/sqlbundle"
 )
 
 type Condition struct {

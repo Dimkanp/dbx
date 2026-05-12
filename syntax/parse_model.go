@@ -5,7 +5,7 @@
 package syntax
 
 import (
-	"github.com/Dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/ast"
 )
 
 func parseModel(node *tupleNode) (*ast.Model, error) {

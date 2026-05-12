@@ -5,9 +5,9 @@
 package xform
 
 import (
-	"github.com/Dimkanp/dbx/consts"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformField(lookup *lookup, field_entry *fieldEntry) (err error) {

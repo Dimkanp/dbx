@@ -8,10 +8,10 @@ import (
 	"fmt"
 	"text/scanner"
 
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/errutil"
-	"github.com/Dimkanp/dbx/internal/inflect"
-	"github.com/Dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/errutil"
+	"github.com/dimkanp/dbx/internal/inflect"
+	"github.com/dimkanp/dbx/ir"
 )
 
 func transformModel(lookup *lookup, model_entry *modelEntry) (err error) {

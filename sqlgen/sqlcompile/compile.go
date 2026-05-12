@@ -4,7 +4,7 @@
 
 package sqlcompile
 
-import "github.com/Dimkanp/dbx/sqlgen"
+import "github.com/dimkanp/dbx/sqlgen"
 
 // Compile reduces the sql expression to normal form
 func Compile(sql sqlgen.SQL) sqlgen.SQL {

@@ -7,7 +7,7 @@
 	"google.golang.org/grpc/codes"
 {{ end -}}
 
-{{- define "is-constraint-error" }}{{/* gotype: github.com/Dimkanp/dbx/code/golang.deleteWorld */}}
+{{- define "is-constraint-error" }}{{/* gotype: github.com/dimkanp/dbx/code/golang.deleteWorld */}}
 func (impl {{ .Receiver }}) isConstraintError(err error) (constraint string, ok bool) {
 	errcode := spanner.ErrCode(err)
 	return "", errcode == codes.AlreadyExists || errcode == codes.OutOfRange || errcode == codes.FailedPrecondition

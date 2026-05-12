@@ -11,10 +11,10 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/Dimkanp/dbx/consts"
-	"github.com/Dimkanp/dbx/internal/inflect"
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sqlgen/sqlembedgo"
+	"github.com/dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/internal/inflect"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sqlgen/sqlembedgo"
 )
 
 func funcMap(dialect string) template.FuncMap {

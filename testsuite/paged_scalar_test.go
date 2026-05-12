@@ -13,8 +13,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	. "github.com/Dimkanp/dbx/testsuite/generated/paged_scalar"
-	"github.com/Dimkanp/dbx/testutil"
+	. "github.com/dimkanp/dbx/testsuite/generated/paged_scalar"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 type Desc struct {

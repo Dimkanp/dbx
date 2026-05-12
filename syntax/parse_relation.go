@@ -5,8 +5,8 @@
 package syntax
 
 import (
-	"github.com/Dimkanp/dbx/ast"
-	"github.com/Dimkanp/dbx/consts"
+	"github.com/dimkanp/dbx/ast"
+	"github.com/dimkanp/dbx/consts"
 )
 
 func parseRelation(node *tupleNode, field *ast.Field) error {

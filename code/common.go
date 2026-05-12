@@ -5,8 +5,8 @@
 package code
 
 import (
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sql"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sql"
 )
 
 type Renderer interface {

@@ -7,9 +7,9 @@ package sql
 import (
 	"fmt"
 
-	"github.com/Dimkanp/dbx/ir"
-	"github.com/Dimkanp/dbx/sqlgen"
-	. "github.com/Dimkanp/dbx/sqlgen/sqlhelpers"
+	"github.com/dimkanp/dbx/ir"
+	"github.com/dimkanp/dbx/sqlgen"
+	. "github.com/dimkanp/dbx/sqlgen/sqlhelpers"
 )
 
 func ExprSQL(expr *ir.Expr, dialect Dialect) sqlgen.SQL {

@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseSuffix(node *tupleNode) (*ast.Suffix, error) {
 	suf := new(ast.Suffix)

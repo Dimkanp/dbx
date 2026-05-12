@@ -4,7 +4,7 @@
 
 package syntax
 
-import "github.com/Dimkanp/dbx/ast"
+import "github.com/dimkanp/dbx/ast"
 
 func parseView(node *tupleNode) (*ast.View, error) {
 	view := new(ast.View)

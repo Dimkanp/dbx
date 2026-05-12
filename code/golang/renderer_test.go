@@ -11,7 +11,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/Dimkanp/dbx/tmplutil"
+	"github.com/dimkanp/dbx/tmplutil"
 )
 
 func TestLoadTemplate(t *testing.T) {

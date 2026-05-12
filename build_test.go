@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/Dimkanp/dbx/testutil"
+	"github.com/dimkanp/dbx/testutil"
 )
 
 var buildConfig = &packages.Config{
